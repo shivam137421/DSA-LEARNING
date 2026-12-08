@@ -54,6 +54,7 @@ pushing my all leetcode solution  to this repo on daily basis.
 | [1394-find-lucky-integer-in-an-array](https://github.com/shivam137421/DSA-LEARNING/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivam137421/DSA-LEARNING/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shivam137421/DSA-LEARNING/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/shivam137421/DSA-LEARNING/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shivam137421/DSA-LEARNING/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shivam137421/DSA-LEARNING/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/shivam137421/DSA-LEARNING/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -198,6 +199,7 @@ pushing my all leetcode solution  to this repo on daily basis.
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivam137421/DSA-LEARNING/tree/master/1352-product-of-the-last-k-numbers) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shivam137421/DSA-LEARNING/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/shivam137421/DSA-LEARNING/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/shivam137421/DSA-LEARNING/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/shivam137421/DSA-LEARNING/tree/master/3904-smallest-stable-index-ii) |
 ## Dynamic Programming
