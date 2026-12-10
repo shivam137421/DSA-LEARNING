@@ -11,6 +11,7 @@ public:
             int element=operations[i][0];
             int index=mp[element];
             nums[index]=operations[i][1];
+            mp.erase(element);
             mp[operations[i][1]]=index;
         }
         return nums;
