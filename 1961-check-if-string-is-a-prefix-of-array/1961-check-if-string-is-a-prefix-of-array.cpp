@@ -8,7 +8,7 @@ public:
             if(s==conc){
                 return true;
             }
-            else if(conc!=s.substr(0,conc.size())){
+            else if(s.size()>conc.size() && conc[conc.size()-1]!=s[conc.size()-1]){
                 return false;
             }
 
