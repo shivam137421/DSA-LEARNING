@@ -54,6 +54,7 @@ pushing my all leetcode solution  to this repo on daily basis.
 | [1394-find-lucky-integer-in-an-array](https://github.com/shivam137421/DSA-LEARNING/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivam137421/DSA-LEARNING/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shivam137421/DSA-LEARNING/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivam137421/DSA-LEARNING/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2256-minimum-average-difference](https://github.com/shivam137421/DSA-LEARNING/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/shivam137421/DSA-LEARNING/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shivam137421/DSA-LEARNING/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -93,6 +94,7 @@ pushing my all leetcode solution  to this repo on daily basis.
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivam137421/DSA-LEARNING/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/shivam137421/DSA-LEARNING/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1859-sorting-the-sentence](https://github.com/shivam137421/DSA-LEARNING/tree/master/1859-sorting-the-sentence) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivam137421/DSA-LEARNING/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shivam137421/DSA-LEARNING/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2785-sort-vowels-in-a-string](https://github.com/shivam137421/DSA-LEARNING/tree/master/2785-sort-vowels-in-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shivam137421/DSA-LEARNING/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -265,6 +267,7 @@ pushing my all leetcode solution  to this repo on daily basis.
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivam137421/DSA-LEARNING/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivam137421/DSA-LEARNING/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String Matching
 |  |
 | ------- |
