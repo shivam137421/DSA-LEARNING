@@ -191,6 +191,7 @@ pushing my all leetcode solution  to this repo on daily basis.
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/shivam137421/DSA-LEARNING/tree/master/0645-set-mismatch) |
+| [1009-complement-of-base-10-integer](https://github.com/shivam137421/DSA-LEARNING/tree/master/1009-complement-of-base-10-integer) |
 | [1386-cinema-seat-allocation](https://github.com/shivam137421/DSA-LEARNING/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/shivam137421/DSA-LEARNING/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Combinatorics
