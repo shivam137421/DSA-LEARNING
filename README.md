@@ -45,6 +45,7 @@ pushing my all leetcode solution  to this repo on daily basis.
 | [0048-rotate-image](https://github.com/shivam137421/DSA-LEARNING/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/shivam137421/DSA-LEARNING/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/shivam137421/DSA-LEARNING/tree/master/0059-spiral-matrix-ii) |
+| [0073-set-matrix-zeroes](https://github.com/shivam137421/DSA-LEARNING/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/shivam137421/DSA-LEARNING/tree/master/0074-search-a-2d-matrix) |
 | [0169-majority-element](https://github.com/shivam137421/DSA-LEARNING/tree/master/0169-majority-element) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shivam137421/DSA-LEARNING/tree/master/0628-maximum-product-of-three-numbers) |
@@ -124,6 +125,7 @@ pushing my all leetcode solution  to this repo on daily basis.
 | [0048-rotate-image](https://github.com/shivam137421/DSA-LEARNING/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/shivam137421/DSA-LEARNING/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/shivam137421/DSA-LEARNING/tree/master/0059-spiral-matrix-ii) |
+| [0073-set-matrix-zeroes](https://github.com/shivam137421/DSA-LEARNING/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/shivam137421/DSA-LEARNING/tree/master/0074-search-a-2d-matrix) |
 ## Simulation
 |  |
@@ -142,6 +144,7 @@ pushing my all leetcode solution  to this repo on daily basis.
 | [0012-integer-to-roman](https://github.com/shivam137421/DSA-LEARNING/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/shivam137421/DSA-LEARNING/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/shivam137421/DSA-LEARNING/tree/master/0041-first-missing-positive) |
+| [0073-set-matrix-zeroes](https://github.com/shivam137421/DSA-LEARNING/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/shivam137421/DSA-LEARNING/tree/master/0169-majority-element) |
 | [0409-longest-palindrome](https://github.com/shivam137421/DSA-LEARNING/tree/master/0409-longest-palindrome) |
 | [0645-set-mismatch](https://github.com/shivam137421/DSA-LEARNING/tree/master/0645-set-mismatch) |
