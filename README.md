@@ -73,6 +73,7 @@ pushing my all leetcode solution  to this repo on daily basis.
 | [3875-construct-uniform-parity-array-i](https://github.com/shivam137421/DSA-LEARNING/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/shivam137421/DSA-LEARNING/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/shivam137421/DSA-LEARNING/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/shivam137421/DSA-LEARNING/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/shivam137421/DSA-LEARNING/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
 | [4053-minimum-operations-to-make-every-element-palindromic](https://github.com/shivam137421/DSA-LEARNING/tree/master/4053-minimum-operations-to-make-every-element-palindromic) |
 ## Heap (Priority Queue)
@@ -215,6 +216,7 @@ pushing my all leetcode solution  to this repo on daily basis.
 | [2256-minimum-average-difference](https://github.com/shivam137421/DSA-LEARNING/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/shivam137421/DSA-LEARNING/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/shivam137421/DSA-LEARNING/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/shivam137421/DSA-LEARNING/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
