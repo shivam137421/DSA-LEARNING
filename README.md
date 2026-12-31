@@ -304,4 +304,8 @@ pushing my all leetcode solution  to this repo on daily basis.
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivam137421/DSA-LEARNING/tree/master/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/shivam137421/DSA-LEARNING/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
