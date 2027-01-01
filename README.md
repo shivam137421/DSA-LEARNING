@@ -171,6 +171,7 @@ pushing my all leetcode solution  to this repo on daily basis.
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/shivam137421/DSA-LEARNING/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/shivam137421/DSA-LEARNING/tree/master/0278-first-bad-version) |
 | [1539-kth-missing-positive-number](https://github.com/shivam137421/DSA-LEARNING/tree/master/1539-kth-missing-positive-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shivam137421/DSA-LEARNING/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/shivam137421/DSA-LEARNING/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -308,4 +309,8 @@ pushing my all leetcode solution  to this repo on daily basis.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/shivam137421/DSA-LEARNING/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shivam137421/DSA-LEARNING/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
